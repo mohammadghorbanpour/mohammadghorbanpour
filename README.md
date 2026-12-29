@@ -7,8 +7,6 @@
 Mechanical engineering undergraduate at the **University of Tehran** (B.Sc. expected 2027), working where fluid mechanics meets computation: writing **CFD solvers from scratch**, designing **turbomachinery**, and applying **machine learning to energy systems**.
 
 - 🔭 Researching explainable AI for medical diagnosis and life-cycle assessment of EV battery chemistries
-- 🎓 Teaching Assistant for Numerical Computation, University of Tehran
-- 🏆 Ranked **115th nationally** in Iran's university entrance exam (top 0.3%)
 - 🌱 Deepening OpenFOAM and physics-informed neural networks
 - 💼 Open to **remote internships** in CFD, thermal engineering and ML
 - 📫 Reach me at **mohammad.ghorbanpour1384@gmail.com**
